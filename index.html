@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#121213">
+  <title>სიტყვა — ქართული Wordle</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <button class="icon-btn" id="helpBtn" aria-label="როგორ ვითამაშოთ">?</button>
+      <div class="brand">სიტყვა</div>
+      <button class="icon-btn" id="newBtn" aria-label="ახალი თამაში">↻</button>
+    </header>
+    <p class="subtitle">გამოიცანი დღევანდელი ქართული სიტყვა</p>
+    <div id="message" class="message" aria-live="polite"></div>
+    <section id="board" class="board" aria-label="თამაშის დაფა"></section>
+    <section id="keyboard" class="keyboard" aria-label="ქართული კლავიატურა"></section>
+    <footer>6 ცდა · 5 ასო</footer>
+  </main>
+
+  <dialog id="helpDialog">
+    <h2>როგორ ვითამაშოთ?</h2>
+    <p>გამოიცანი 5-ასოიანი ქართული სიტყვა 6 ცდაში.</p>
+    <ul>
+      <li><span class="sample green">ა</span> ასო სწორია და სწორ ადგილას დგას.</li>
+      <li><span class="sample yellow">ბ</span> ასო სიტყვაში არის, მაგრამ სხვა ადგილზე.</li>
+      <li><span class="sample gray">გ</span> ეს ასო სიტყვაში არ არის.</li>
+    </ul>
+    <p>შეიყვანე სიტყვა ეკრანის კლავიატურით ან შენი კლავიატურით.</p>
+    <button class="primary" id="closeHelp">გასაგებია</button>
+  </dialog>
+  <script src="script.js"></script>
+</body>
+</html>
